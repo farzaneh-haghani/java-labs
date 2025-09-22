@@ -9,7 +9,7 @@ Pattern:
 - Encapsulation by making fields private or protected and just having access to them by getter or setter methods.
 */
 
-package Project;
+package project;
 
 import java.time.LocalDateTime;
 import java.util.ArrayList;
